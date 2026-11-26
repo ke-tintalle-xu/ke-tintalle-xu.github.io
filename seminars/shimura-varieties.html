@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<title>Shimura Varieties and the Geometry of Langlands Correspondences · Ryan Xu</title>
+<meta name="description" content="Shimura Varieties and the Geometry of Langlands Correspondences: schedule, abstracts and references.">
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script defer src="../assets/katex/katex.min.js"></script>
+<script defer src="../assets/katex/auto-render.min.js"></script>
+<script defer src="../assets/math.js"></script>
+<script defer src="../assets/friend.js"></script>
+</head>
+<body>
+<div class="wrap">
+<div class="creek" aria-hidden="true"></div>
+<header class="top">
+  <p class="name"><a class="name" href="../index.html" aria-label="Ryan Xu"><svg class="door" viewBox="0 0 20 20"><title>pedo mellon a minno</title><circle cx="10" cy="10" r="8.6" fill="none" stroke="currentColor" stroke-width="1.1"/><circle cx="10" cy="10" r="1.35" fill="currentColor"/></svg>Ryan Xu</a></p>
+  <nav>
+    <a href="../research.html">Research</a>
+    <a href="../seminars.html" aria-current="page">Seminars</a>
+    <a href="../notes.html">Notes</a>
+    <a href="../music.html">Music</a>
+    <a href="../files/cv.pdf">CV</a>
+  </nav>
+</header>
+<main class="page seminar">
+  <h1>Shimura Varieties and the Geometry of Langlands Correspondences</h1>
+  <div class="lede"><p>The goal is to examine how the cohomology of Shimura varieties realizes Langlands correspondences. Starting from the Eichler–Shimura relation on \(X_0(11)\), we explore perfectoid modular curves, Caraiani–Scholze’s description of the fibers of the Hodge–Tate period map, \(p\)-adic comparison theorems, and the \(p\)-adic cohomology of the Drinfeld tower, where the \(p\)-adic Langlands correspondence for \(\mathrm{GL}_2(\mathbb{Q}_p)\) appears. We then glue the cohomology of Igusa varieties by means of Igusa stacks over \(\mathrm{Bun}_G\), which brings in the parameters of Fargues–Scholze, and we close with Scholze’s motivic proof of independence of \(\ell\) and the Hyodo–Kato realization of Berkovich motives. At the end we compare what the two kinds of cohomology keep, a semisimple \(L\)-parameter on one side and the Hodge filtration on the other.</p></div>
+<section class="info">
+<dl class="practical">
+<div><dt>Time</dt><dd>Wednesdays, 6:15–7:45 pm ET</dd></div>
+<div><dt>Location</dt><dd>CUNY Graduate Center, 365 Fifth Avenue, Room 4214.03 (Math Thesis Room)</dd></div>
+<div><dt>Organizers</dt><dd>Tomás Abért (CUNY), Ilaria Fiore (NYU), Ryan Xu (Columbia)</dd></div>
+</dl>
+</section>
+<section class="term"><h2>Fall 2025</h2>
+<section class="part"><h3>Block I. From Elliptic Curves to Arithmetic Cohomology</h3>
+<article class="meeting" id="meeting-1">
+<h4>Modular Curves and the Eichler–Shimura Relation</h4>
+<p class="when"><span class="date">Wednesday, October 15, 2025</span> <span class="speaker">Tomás Abért (CUNY)</span></p>
+<p>We construct the modular curve \(Y(N)/\mathbb{Q}\) for \(N \ge 3\), which classifies elliptic curves with a full level-\(N\) structure. By the Weil pairing, the geometric connected components of \(Y(N)\) are indexed by the primitive \(N\)-th roots of unity, and \(\mathrm{GL}_2(\mathbb{Z}/N\mathbb{Z})\) permutes them through the determinant. We then turn to \(X_0(11)\), a curve of genus one with good reduction away from \(11\). Isogeny correspondences at the primes \(r \ne 11\) define Hecke operators \(T_r\) on the two-dimensional parabolic cohomology \(H_\ell = H^1_{\text{ét}}(X_0(11)_{\overline{\mathbb{Q}}}, \mathbb{Q}_\ell)\), a proper subspace of \(H^1_{\text{ét}}(Y_0(11)_{\overline{\mathbb{Q}}}, \mathbb{Q}_\ell)\). The space \(S_2(\Gamma_0(11)) \simeq H^0(X_0(11)_{\mathbb{C}}, \Omega^1)\) is spanned by the normalized eigenform \(f(q) = \sum_{n \ge 1} a_n q^n\), with \(T_r f = a_r f\). For \(r \nmid 11\ell\), the Eichler–Shimura relation implies \(\det(X - \mathrm{Frob}_r^{\mathrm{geom}} \mid H_\ell) = X^2 - a_r X + r\), and in particular \(a_r = r + 1 - |X_0(11)(\mathbb{F}_r)|\) for every prime \(r \ne 11\).</p>
+<p class="reading"><em>Reading.</em> Conrad (<em>Math 248B – Modular curves</em>, §§7, 12, 16–17, and <em>Classical analytic modular curves</em>, Theorem 2.1), Mazur (1977, II §§1, 6), Milne (<em>Modular Functions and Modular Forms</em>, Theorem 2.22, Lemma 11.10, pp. 113–114), Milne (<em>Abelian Varieties</em>, Ch. I, §13), Milne (<em>Elliptic Curves</em>, Ch. V, Exercise 3.9).</p>
+</article>
+<article class="meeting" id="meeting-2">
+<h4>Good Reduction and the Modular Tower</h4>
+<p class="when"><span class="date">Wednesday, October 22, 2025</span> <span class="speaker">Ilaria Fiore (NYU)</span></p>
+<p>What changes when the torsion prime equals the reduction prime \(p \ne 11\)? For \(\ell \ne p\), we showed that \(H_\ell\) is unramified at \(p\) with geometric Frobenius trace \(a_p\), and for \(\ell = p\) this fails. For an elliptic curve \(E\) with good reduction over a finite extension \(K/\mathbb{Q}_p\) or over \(C = \widehat{\overline{\mathbb{Q}}}_p\), we introduce the tangent line \(\operatorname{Lie} E\), the invariant differentials \(\omega_E\), the covariant Tate module \(T_p E\) with a basis \(\beta \colon \mathbb{Z}_p^2 \xrightarrow{\sim} T_p E\), and the Weil pairing \(\bigwedge^2 T_p E \xrightarrow{\sim} \mathbb{Z}_p(1)\). Using the duality \(H_\ell \simeq (V_\ell J_0(11))^\vee\), we assemble the tower \(X_n \to X_0(11)\) of modular curves of level \(11p^n\), embed \(H_\ell\) by pullback, and ask how the line \(\operatorname{Lie} E \otimes C(1)\) sits inside \(T_p E \otimes_{\mathbb{Z}_p} C\).</p>
+<p class="reading"><em>Reading.</em> Milne (<em>Abelian Varieties</em>, Ch. I, §§7, 12–13), Milne (<em>Elliptic Curves</em>, Ch. V, Propositions 8.1 and 8.3).</p>
+</article>
+<p class="pause">Wednesday, October 29, 2025. No meeting (reading and preparation week).</p>
+</section>
+<section class="part"><h3>Block II. A Hodge–Tate Line on the Modular Curve</h3>
+<article class="meeting" id="meeting-3">
+<h4>The Hodge–Tate Exact Sequence and Infinite \(p\)-Level</h4>
+<p class="when"><span class="date">Wednesday, November 5, 2025</span> <span class="speaker">Ryan Xu (Columbia)</span></p>
+<p class="note-link"><a href="../files/notes/hodge-tate-line.pdf">Notes for this talk</a></p>
+<p>Over \(\mathcal{O}_C\), the group schemes \(\mu_{p^n}\) and \(\mathbb{Z}/p^n\mathbb{Z}\) have isomorphic generic fibers and distinct special fibers, which leads us to the \(p\)-divisible group \(G = \mathcal{E}[p^\infty]\) of a model \(\mathcal{E}/\mathcal{O}_C\) of an elliptic curve \(E/C\) with good reduction. By the Hodge–Tate exact sequence \(0 \to \operatorname{Lie} G \otimes_{\mathcal{O}_C} C(1) \to T_p G \otimes_{\mathbb{Z}_p} C \to \omega_{G^\vee} \otimes_{\mathcal{O}_C} C \to 0\) of Fargues, a trivialization \(\beta \colon \mathbb{Z}_p^2 \xrightarrow{\sim} T_p E\) determines the period line \(L_{E,\beta} = \beta_C^{-1}(\operatorname{Lie} E \otimes C(1)) \subset C^2\), and \(L_{(E,\beta)\cdot g} = g^{-1} L_{E,\beta}\) for the right action \((E,\beta)\cdot g = (E, \beta \circ g)\) of \(\mathrm{GL}_2(\mathbb{Z}_p)\). Since \(I_2 + p^n e_{21}\) is trivial modulo \(p^n\) and moves every line but one, the point \([L_{E,\beta}] \in \mathbb{P}^1(C)\) is defined only at infinite level. For a tame level \(K^p\) contained in a principal congruence subgroup of level \(N \ge 3\) prime to \(p\), Scholze glues the compactified modular curves \(X_n^\ast\) of level \(\Gamma(p^n)K^p\) into a perfectoid space \(X_\infty^\ast \sim \varprojlim_n X_n^\ast\) with a \(\mathrm{GL}_2(\mathbb{Q}_p)\)-equivariant period map \(\pi_{\mathrm{HT}} \colon X_\infty^\ast \to \mathbb{P}_C^{1,\mathrm{an}}\).</p>
+<p class="reading"><em>Reading.</em> Scholze (2015, Theorems 3.1.2 and 3.3.18), Scholze–Weinstein (2013, Proposition 5.1.6(iii)).</p>
+</article>
+<article class="meeting" id="meeting-4">
+<h4>Ordinary and Supersingular Loci on \(X_\infty^\ast\)</h4>
+<p class="when"><span class="date">Wednesday, November 12, 2025</span> <span class="speaker">Ryan Xu (Columbia)</span></p>
+<p class="note-link"><a href="../files/notes/hodge-tate-line.pdf">Notes for this talk</a></p>
+<p>From the identity \(\ker(T_p G \to \omega_{G^\vee} \otimes_{\mathcal{O}_C} C) = T_p G^{\mathrm{mult}}\), we prove that an elliptic curve with good reduction is ordinary if and only if the line \(L_{E,\beta}\) is defined over \(\mathbb{Q}_p\) (a Tate curve also has a rational line, so good reduction matters). Globally on \(X_\infty^\ast\), the preimage \(\pi_{\mathrm{HT}}^{-1}(\mathbb{P}^1(\mathbb{Q}_p))\) is the closure of the ordinary locus, which contains the cusps and the Tate curves, and its complement is the supersingular locus \(X_\infty^{\mathrm{ss}} = \pi_{\mathrm{HT}}^{-1}(\Omega)\) over the Drinfeld half-plane \(\Omega = \mathbb{P}_C^{1,\mathrm{an}} \setminus \mathbb{P}^1(\mathbb{Q}_p)\). By Serre–Tate theory, \(X_\infty^{\mathrm{ss}}\) is a finite disjoint union of copies of the Lubin–Tate tower at infinite level, and under the isomorphism \(\mathcal{M}_{\mathrm{LT},\infty} \simeq \mathcal{M}_{\mathrm{Dr},\infty}\) the map \(\pi_{\mathrm{HT}}\) becomes the period map \(\mathcal{M}_{\mathrm{Dr},\infty} \to \Omega\) of the Drinfeld tower. Since \(H^i_{\text{ét}}(X_\infty^\ast, \Lambda) \simeq \varinjlim_n H^i_{\text{ét}}(X_n^\ast, \Lambda)\) for \(\Lambda = \mathbb{Z}/\ell^m\mathbb{Z}\), the cohomology of the tower is the cohomology of \(\mathbb{P}_C^{1,\mathrm{an}}\) with coefficients in \(R\pi_{\mathrm{HT},\ast}\Lambda\), and we later compute the stalks of the analogous complex on a compact Shimura curve for \(\ell \ne p\).</p>
+<p class="reading"><em>Reading.</em> Scholze (2015, Theorem 3.1.2 and the discussion after it, Proposition 3.3.1, Remark 3.3.7, Lemmas 3.3.6 and 3.3.19), Scholze (2012, Corollary 7.18), Scholze–Weinstein (2013, Theorem 2.4.7, §§6–7), Katz (1981, Exposé Vbis, Theorem 1.2.1).</p>
+</article>
+</section>
+<section class="part"><h3>Block III. Compact Unitary Shimura Varieties and Igusa Geometry</h3>
+<article class="meeting" id="meeting-5">
+<h4>Compact Unitary Shimura Curves and Tame Hecke Invariance</h4>
+<p class="when"><span class="date">Wednesday, November 19, 2025</span> <span class="speaker">Ilaria Fiore (NYU)</span></p>
+<p>To avoid cusps, we work with a proper Shimura curve of PEL type for a unitary similitude group \(G\) over a CM field \(F\), with signature \((1,1)\) at one archimedean place and definite elsewhere, and with good reduction at a prime \(p\) that splits completely in \(F\). The endomorphism structure isolates a summand \(T_p^{\mathrm{var}} A\) of the Tate module, of rank two over \(\mathbb{Z}_p\), on which the Hodge–Tate filtration is a line. So the flag variety is \(\mathcal{F}\ell_C \simeq \mathbb{P}_C^1\), the target of Caraiani–Scholze’s period map \(\pi_{\mathrm{HT}} \colon \mathcal{S}_{K^p} \to \mathcal{F}\ell_C\), with the ordinary stratum over \(\mathbb{P}^1(\mathbb{Q}_p)\) and the basic stratum over \(\Omega\), as on the modular curve. We show that prime-to-\(p\) isogenies compatible with the PEL structure preserve the Hodge–Tate filtration, so the tame Hecke correspondences act on the fibers of \(\pi_{\mathrm{HT}}\).</p>
+<p class="reading"><em>Reading.</em> Caraiani–Scholze (2017, Theorems 1.10 and 2.1.2, §§4.3–4.4, 5.1, 5.4–5.6).</p>
+</article>
+<p class="pause">Wednesday, November 26, 2025. No meeting (Thanksgiving recess).</p>
+<article class="meeting" id="meeting-6">
+<h4>Central Leaves and Perfect Igusa Schemes</h4>
+<p class="when"><span class="date">Wednesday, December 3, 2025</span> <span class="speaker">Tomás Abért (CUNY)</span></p>
+<p>On the special fiber \(S_k\) over \(k = \overline{\mathbb{F}}_p\), the Newton stratum \(S_k^b\) for \(b \in B(G,\mu^{-1})\) fixes the isogeny class of \(A[p^\infty]\) with its extra structure, and the central leaf \(C^b\) fixes the isomorphism class, by the condition \(A[p^\infty] \simeq \mathbb{X}_b\) for a completely slope divisible \(\mathbb{X}_b\). Over \(\mathbb{F}_5\), the ordinary curves \(y^2 = x^3 + x + 1\) and \(y^2 = x^3 + 2x + 1\), with \(j\)-invariants \(2\) and \(4\), have isomorphic \(5\)-divisible groups over \(\overline{\mathbb{F}}_5\) and are not isogenous, so a leaf can contain abelian varieties that are not isogenous. The choice of an isomorphism \(\rho \colon A[p^\infty] \xrightarrow{\sim} \mathbb{X}_b\) defines the perfect Igusa scheme \(\mathrm{Ig}^b\), a pro-étale torsor over \((C^b)^{\mathrm{perf}}\) under the profinite group \(\Gamma_b\) of automorphisms of \(\mathbb{X}_b\) with its extra structure. The group \(J_b(\mathbb{Q}_p)\) of self-quasi-isogenies of \(\mathbb{X}_b\) compatible with the extra structure acts on \(\mathrm{Ig}^b\), and the cohomology of \(\mathrm{Ig}^b\) is the colimit of the cohomology of Mantovan’s Igusa varieties \(I_{\mathrm{Mant},m}^b\) of finite level.</p>
+<p class="reading"><em>Reading.</em> Caraiani–Scholze (2017, §4.3), Katz (1981, Exposé Vbis, pp. 148–150).</p>
+</article>
+<article class="meeting" id="meeting-7">
+<h4>Stalks of the Hodge–Tate Pushforward</h4>
+<p class="when"><span class="date">Wednesday, December 10, 2025</span> <span class="speaker">Ilaria Fiore (NYU)</span></p>
+<p>The flag variety has Newton strata \(\mathcal{F}\ell_C^b\), indexed by \(b \in B(G,\mu^{-1})\). For \(\Lambda = \mathbb{Z}/\ell^n\mathbb{Z}\) with \(\ell \ne p\), we present Caraiani–Scholze’s theorem that each geometric stalk \((R\pi_{\mathrm{HT},\ast}\Lambda)_{\bar{x}}\) at \(\bar{x} \in \mathcal{F}\ell_C^b\) is the étale cohomology \(R\Gamma_{\text{ét}}(\mathrm{Ig}^b, \Lambda)\), compatibly with the prime-to-\(p\) Hecke correspondences. On our curve, the stalks over the ordinary stratum \(\mathbb{P}^1(\mathbb{Q}_p)\) are the cohomology of the ordinary Igusa tower, and the stalks over \(\Omega\) are the cohomology of the basic Igusa variety. However, stalks alone do not determine \(R\pi_{\mathrm{HT},\ast}\Lambda\). For odd \(\ell\), the local system \(L_-\) on \(\mathbb{G}_{m,C}\) of anti-invariants in the pushforward of \(\Lambda\) along \(s \mapsto s^2\) has stalk \(\Lambda\) everywhere, as the constant sheaf has, and yet \(H^0(\mathbb{G}_{m,C}, L_-) = 0\). The Igusa stack will close this gap.</p>
+<p class="reading"><em>Reading.</em> Caraiani–Scholze (2017, Theorems 1.11, 1.15 and 4.4.4, Lemma 4.2.18).</p>
+</article>
+<p class="pause">Mid-December 2025 – late January 2026. Winter recess.</p>
+</section>
+</section>
+<section class="term"><h2>Spring 2026</h2>
+<section class="part"><h3>Block IV. What \(p\)-adic Cohomology Remembers</h3>
+<article class="meeting" id="meeting-8">
+<h4>Proper de Rham Comparison</h4>
+<p class="when"><span class="date">Wednesday, February 11, 2026</span> <span class="speaker">Ryan Xu (Columbia)</span></p>
+<p class="note-link"><a href="../files/notes/p-adic-cohomology.pdf">Notes for this talk</a></p>
+<p>Let \(E\) be an elliptic curve with good reduction over a finite extension \(K/\mathbb{Q}_p\). The dual of the Hodge–Tate sequence is a sequence for \(H^1_{\text{ét}}(E_{\overline{K}}, \mathbb{Q}_p) = (V_p E)^\vee\), namely \(0 \to H^1(E,\mathcal{O}_E) \otimes_K C \to H^1_{\text{ét}}(E_{\overline{K}}, \mathbb{Q}_p) \otimes_{\mathbb{Q}_p} C \to H^0(E,\Omega^1_E) \otimes_K C(-1) \to 0\), whose subspace is the annihilator of the period line we met in the fall. We compare this sequence with the Hodge filtration on \(H^1_{\text{dR}}(E/K)\). The subspace is the graded piece \(\mathrm{gr}^0\), and the differentials, which form \(\mathrm{Fil}^1\), reappear as the twisted quotient. To recover the filtration itself we introduce Fontaine’s filtered field \(B_{\text{dR}}\) and, for a \(p\)-adic representation \(W\) of \(G_K\), the filtered \(K\)-vector space \(D_{\text{dR}}(W) = (W \otimes_{\mathbb{Q}_p} B_{\text{dR}})^{G_K}\). For every smooth proper algebraic or rigid-analytic variety \(X/K\), Scholze’s de Rham comparison theorem establishes the Hodge–Tate decomposition and a filtered isomorphism \(D_{\text{dR}}(H^i_{\text{ét}}(X_{\overline{K}}, \mathbb{Q}_p)) \simeq H^i_{\text{dR}}(X/K)\).</p>
+<p class="reading"><em>Reading.</em> Scholze (2013, Corollary 1.8 and Theorem 8.4), Milne (<em>Abelian Varieties</em>, Ch. I, Theorem 12.1), Scholze–Weinstein (2013, Proposition 5.1.6).</p>
+</article>
+<article class="meeting" id="meeting-9">
+<h4>Semistable Comparison and Filtered \((\varphi, N)\)-Modules</h4>
+<p class="when"><span class="date">Wednesday, February 25, 2026</span> <span class="speaker">Ryan Xu (Columbia)</span></p>
+<p class="note-link"><a href="../files/notes/p-adic-cohomology.pdf">Notes for this talk</a></p>
+<p>When \(X/K\) has a proper strictly semistable model \(\mathcal{X}/\mathcal{O}_K\), log-crystalline cohomology of the special fiber produces the Hyodo–Kato cohomology \(H^i_{\text{HK}}(\mathcal{X}_k)\) over \(K_0 = W(k)[1/p]\), with a Frobenius \(\varphi\) and a monodromy operator \(N\) that satisfy \(N\varphi = p\varphi N\). We state the semistable comparison theorem, a \((\varphi, N, G_K)\)-equivariant isomorphism \(H^i_{\text{ét}}(X_{\overline{K}}, \mathbb{Q}_p) \otimes_{\mathbb{Q}_p} B_{\text{st}} \simeq H^i_{\text{HK}}(\mathcal{X}_k) \otimes_{K_0} B_{\text{st}}\) (proved by Kato and Tsuji, by Faltings, and by Nizioł, whose proof by \(K\)-theory we follow). The Hyodo–Kato isomorphism \(\rho_\pi \colon H^i_{\text{HK}}(\mathcal{X}_k) \otimes_{K_0} K \xrightarrow{\sim} H^i_{\text{dR}}(X/K)\) depends on the uniformizer \(\pi\), and after extension of scalars to \(B_{\text{dR}}\) the comparison respects filtrations. So the étale cohomology determines a filtered \((\varphi, N)\)-module. On \(D = \mathbb{Q}_p e_0 \oplus \mathbb{Q}_p e_1\) with \(\varphi(e_0)=e_0\), \(\varphi(e_1)=pe_1\), \(N(e_0)=0\), and \(N(e_1)=e_0\), we show that the filtered \((\varphi, N)\)-modules defined by \(\mathrm{Fil}^1_\lambda D = \mathbb{Q}_p(e_1 + \lambda e_0)\) for \(\lambda \in \mathbb{Q}_p\) are pairwise non-isomorphic, so the Hodge filtration carries moduli beyond \((\varphi, N)\).</p>
+<p class="reading"><em>Reading.</em> Nizioł (2008, §2.1, Lemma 3.7 and Theorem 3.8).</p>
+</article>
+<article class="meeting" id="meeting-10">
+<h4>Pro-Étale Cohomology of the Drinfeld Half-Plane</h4>
+<p class="when"><span class="date">Wednesday, March 11, 2026</span> <span class="speaker">Ilaria Fiore (NYU)</span></p>
+<p>On the Drinfeld half-plane \(\Omega_K = \mathbb{P}_K^1 \setminus \mathbb{P}^1(K)\) over a finite extension \(K/\mathbb{Q}_p\), with base change \(\Omega = \Omega_{K,C}\), we introduce the smooth and the continuous Steinberg representations \(\mathrm{Sp}(\mathbb{Q}_p)\) and \(\mathrm{Sp}^{\mathrm{cont}}(\mathbb{Q}_p)\) of \(\mathrm{GL}_2(K)\), with coefficients in \(\mathbb{Q}_p\). We present Colmez–Dospinescu–Nizioł’s strictly exact sequence of Fréchet spaces \(0 \to \mathcal{O}(\Omega)/C \xrightarrow{j} H^1_{\text{proét}}(\Omega, \mathbb{Q}_p(1)) \to \mathrm{Sp}(\mathbb{Q}_p)^\ast \to 0\). The vectors with bounded \(\mathrm{GL}_2(K)\)-orbit form the image of \(H^1_{\text{ét}}(\Omega, \mathbb{Q}_p(1)) \simeq \mathrm{Sp}^{\mathrm{cont}}(\mathbb{Q}_p)^\ast\). We describe a class in \(H^1_{\text{proét}}(\Omega, \mathbb{Q}_p(1))\) as a pair \((x,\omega)\) with \(x \in (H^1_{\text{HK}} \widehat{\otimes}_{K_0} B_{\text{st}}^+)^{N=0,\varphi=p}\), where \(H^1_{\text{HK}}\) is the Hyodo–Kato cohomology of the special fiber of a semistable model, and \(\omega \in \Omega^1(\Omega)\), such that \(x\) and \(\omega\) have the same image in \(H^1_{\text{dR}}(\Omega)\). Then \(j([f]) = (0, df)\), so the subspace consists of the exact differentials and the quotient \(\mathrm{Sp}(\mathbb{Q}_p)^\ast\) is the Hyodo–Kato part.</p>
+<p class="reading"><em>Reading.</em> Colmez–Dospinescu–Nizioł (2020b, Theorems 1.3 and 1.8, Remark 1.10, §§3.3 and 5.1).</p>
+</article>
+<p class="pause">Wednesday, March 18, 2026. No meeting (Columbia and NYU Spring Break).</p>
+<article class="meeting" id="meeting-11">
+<h4>The Drinfeld Tower and \(p\)-adic Local Langlands</h4>
+<p class="when"><span class="date">Wednesday, March 25, 2026</span> <span class="speaker">Tomás Abért (CUNY)</span></p>
+<p>Let \(D\) be the quaternion division algebra over \(\mathbb{Q}_p\). The Drinfeld tower \((\mathcal{M}_n)\) over the Drinfeld half-plane, base changed to \(C\), carries commuting actions of \(\mathrm{GL}_2(\mathbb{Q}_p)\), \(D^\times\), and \(W_{\mathbb{Q}_p}\). Fix a finite extension \(L/\mathbb{Q}_p\) and an absolutely irreducible two-dimensional de Rham \(L\)-representation \(V\) of \(G_{\mathbb{Q}_p}\) with irreducible \(\mathrm{WD}(V)\) and Hodge–Tate weights \(0\) and \(1\) (the cyclotomic character having weight \(1\)). Colmez–Dospinescu–Nizioł prove that the multiplicity space \(\operatorname{Hom}_{L[W_{\mathbb{Q}_p}]}(V, L \otimes_{\mathbb{Q}_p} \varinjlim_n H^1_{\text{ét}}(\mathcal{M}_n, \mathbb{Q}_p(1)))\) is \(\mathrm{JL}(V) \otimes_L \Pi(V)^\ast\). Here \(\mathrm{JL}(V)\) is the smooth representation of \(D^\times\) attached to \(\mathrm{WD}(V)\) by the local Langlands and Jacquet–Langlands correspondences, and \(\Pi(V)\) is the unitary Banach representation of \(\mathrm{GL}_2(\mathbb{Q}_p)\) attached to \(V\) by the \(p\)-adic local Langlands correspondence. Only \(\Pi(V)\) sees the Hodge filtration. We sketch the global input, in which quaternionic Shimura curves uniformized by the Drinfeld tower and local–global compatibility compute the multiplicity spaces of the Hyodo–Kato cohomology of the tower.</p>
+<p class="reading"><em>Reading.</em> Colmez–Dospinescu–Nizioł (2020a, Theorems 0.2 and 0.4, Corollary 2.16, §§0 and 5), Dospinescu–Le Bras (2017, §§3–4), Harris–Taylor (2001, Ch. VII).</p>
+</article>
+<p class="pause">Wednesdays, April 1 and April 8, 2026. No meetings (CUNY Spring Recess).</p>
+</section>
+<section class="part"><h3>Block V. Gluing Igusa Cohomology by Modifications</h3>
+<article class="meeting" id="meeting-12">
+<h4>Bundles on the Fargues–Fontaine Curve and Modifications</h4>
+<p class="when"><span class="date">Wednesday, April 22, 2026</span> <span class="speaker">Tomás Abért (CUNY)</span></p>
+<p>Away from characteristic \(2\), the trivial and the sign representations of \(C_2\) are sheaves on \(BC_2\) with the same fiber and different invariants, so a sheaf on a classifying stack carries more than its fiber. For a Shimura datum \((G,X)\) of Hodge type with minuscule \(\mu\), we introduce diamonds, the Fargues–Fontaine curve, and the stack \(\mathrm{Bun}_G\) over \(k = \overline{\mathbb{F}}_p\). For \(\ell \ne p\) and a Noetherian \(\mathbb{Z}_\ell\)-algebra \(\Lambda\) in which \(\ell\) is nilpotent, the neutral stratum \(i_1 \colon \mathrm{Bun}_{G,k}^{[1]} \hookrightarrow \mathrm{Bun}_{G,k}\) is the classifying stack of \(G(\mathbb{Q}_p)\), and its derived category of sheaves is \(D_{\text{sm}}(G(\mathbb{Q}_p), \Lambda)\). A lattice computation over the discrete valuation ring \(B_{\mathrm{dR}}^+(C)\) turns the period line we studied in the fall into a point \(x \in \mathrm{Gr}_{G,\mu^{-1}}\), which defines a modification \(\mathcal{E}^0 \dashrightarrow \mathcal{E}_x\) of the trivial bundle of type \(\mu^{-1}\), and the Beauville–Laszlo map \(\mathrm{BL} \colon \mathrm{Gr}_{G,\mu^{-1}} \to \mathrm{Bun}_{G,\mu^{-1}}\) sends \(x\) to \(\mathcal{E}_x\).</p>
+<p class="reading"><em>Reading.</em> Fargues–Scholze (2024, §III.3), Daniels–van Hoften–Kim–Zhang (2026, §§2.1–2.5 and 8.1).</p>
+</article>
+<article class="meeting" id="meeting-13">
+<h4>The Igusa Stack and Hecke Operators</h4>
+<p class="when"><span class="date">Wednesday, May 6, 2026</span> <span class="speaker">Ryan Xu (Columbia)</span></p>
+<p class="note-link"><a href="../files/notes/igusa-cohomology.pdf">Notes for this talk</a></p>
+<p>We build the Igusa stack \(\mathrm{Igs}_{K^p}\), an Artin v-stack, from formal abelian schemes and formal quasi-isogenies that induce isomorphisms of crystalline \(G\)-bundles. Theorem I of Daniels–van Hoften–Kim–Zhang states that the square formed by the Hodge–Tate period map \(\mathcal{S}_{K^p}^\circ \to \mathrm{Gr}_{G,\mu^{-1}}\) of the good reduction locus at infinite level at \(p\), the map \(\overline{\pi}_{\mathrm{HT}} \colon \mathrm{Igs}_{K^p} \to \mathrm{Bun}_{G,\mu^{-1}}\), and \(\mathrm{BL}\) is Cartesian, and that \(\mathrm{Igs}_{K^p}\) is \(\ell\)-cohomologically smooth of dimension zero. By base change, \(R\pi_{\mathrm{HT},\ast}\Lambda\) is the pullback along \(\mathrm{BL}\) of the Igusa complex \(\mathcal{F} = R\overline{\pi}_{\mathrm{HT},k,\ast}\Lambda\), a single object whose restrictions to the Newton strata are the Igusa cohomologies we met in the fall. We extend \(\mathcal{F}\) by zero to \(j_{\mu,!}\mathcal{F}\) on \(\mathrm{Bun}_{G,k}\) and, after choosing \(\sqrt{p} \in \Lambda\) for the half twist in the Satake sheaf, define the Hecke operator \(T_\mu\) with one leg.</p>
+<p class="reading"><em>Reading.</em> Daniels–van Hoften–Kim–Zhang (2026, Theorem I, Theorem 8.3.1, Remark 8.4.2, §§5.2 and 8.4), Fargues–Scholze (2024, Ch. IX).</p>
+</article>
+<article class="meeting" id="meeting-14">
+<h4>Recovering Shimura Cohomology and Weil Constituents</h4>
+<p class="when"><span class="date">Wednesday, May 13, 2026</span> <span class="speaker">Ryan Xu (Columbia)</span></p>
+<p class="note-link"><a href="../files/notes/igusa-cohomology.pdf">Notes for this talk</a></p>
+<p>Let \(E\) be the completion of the reflex field at a place above \(p\), and let \(d = \dim \mathrm{Sh}\). Theorem 8.4.9 of Daniels–van Hoften–Kim–Zhang identifies \(\varinjlim_{K_p} R\Gamma_{\text{ét}}(\mathrm{Sh}_{K_p K^p,C}, \Lambda)\) with \(i_1^\ast T_\mu(j_{\mu,!}\mathcal{F}[-d])(-d/2)\) in \(D_{\text{sm}}(G(\mathbb{Q}_p), \Lambda)^{BW_E}\), compatibly with the prime-to-\(p\) Hecke actions. The proof reverses the earlier modification over the neutral stratum, matches the Frobenius descent datum with the action of \(W_E\), and passes from \(\mathcal{S}_{K^p,C}^\circ\) to the algebraic tower by nearby cycles. For the consequence, let \(\Lambda\) now be the ring of integers of a finite extension of \(\mathbb{Q}_\ell\) containing \(\sqrt{p}\), let \(L\) be \(\overline{\mathbb{F}}_\ell\) or \(\overline{\mathbb{Q}}_\ell\), and let \(\chi \colon Z_{K_p} \to L\) be a character of the center of the Hecke algebra at \(p\), with Fargues–Scholze parameter \(\varphi_\chi\). If \(\ell \nmid |\pi_0(Z(G))|\), the spectral action of Fargues–Scholze shows that at finite level \(K = K_p K^p\) every irreducible \(W_E\)-subquotient of \(H^i_{\text{ét}}(\mathrm{Sh}_{K,\overline{E}}, \Lambda)(d/2) \otimes_{Z_{K_p},\chi} L\) is a subquotient of \(r_\mu \circ \varphi_\chi|_{W_E}\), where \(r_\mu\) is the representation of the \(L\)-group with highest weight \(\mu\). For hyperspecial \(K_p\) and \(L = \overline{\mathbb{Q}}_\ell\) this is closely related to the generalization of the Eichler–Shimura relation that Blasius and Rogawski conjectured.</p>
+<p class="reading"><em>Reading.</em> Daniels–van Hoften–Kim–Zhang (2026, Theorem 8.4.9, Proposition 8.4.11, Corollary 9.1.5, Theorem 9.2.1), Fargues–Scholze (2024, Ch. X).</p>
+</article>
+<p class="pause">Wednesday, May 20, 2026. No meeting (Columbia University Commencement and CUNY Mathematics Qualifying Examinations).</p>
+</section>
+<section class="part"><h3>Block VI. Langlands Parameters and the Choice of Cohomology</h3>
+<article class="meeting" id="meeting-15">
+<h4>Motivic Excursion Operators and Independence of \(\ell\)</h4>
+<p class="when"><span class="date">Wednesday, May 27, 2026</span> <span class="speaker">Ilaria Fiore (NYU)</span></p>
+<p>Fix a reductive group \(G\) over a nonarchimedean local field \(F\) with residue field \(\mathbb{F}_q\) of characteristic \(p\). Does the semisimple \(L\)-parameter \(\varphi_{\pi,\iota}\) that Fargues and Scholze attach to an irreducible smooth complex representation \(\pi\) of \(G(F)\) depend on the prime \(\ell \ne p\) or on the isomorphism \(\iota \colon \overline{\mathbb{Q}}_\ell \xrightarrow{\sim} \mathbb{C}\) (with \(\sqrt{q}\) normalized through \(\iota\))? Scholze proves that it does not. We recall excursion operators and outline Scholze’s construction of a map \(Z^{\mathrm{spec}}(G, \mathbb{Q}(\sqrt{q})) \to Z(G(F), \mathbb{Q}(\sqrt{q}))\), from functions on the moduli of \(L\)-parameters to the Bernstein center, whose base change to \(\mathbb{Q}_\ell\) is the map \(\Psi_G\) of Fargues–Scholze for every \(\ell \ne p\). The construction runs the geometrization with Berkovich motives, which realize to \(\ell\)-adic sheaves for every \(\ell \ne p\), and it uses the coarse moduli space of \(L\)-parameters of Dat–Helm–Kurinczuk–Moss. We prove the \(\ell\)-adic separatedness of the Bernstein center over \(\mathbb{Z}_\ell\) that closes the argument.</p>
+<p class="reading"><em>Reading.</em> Scholze (2026, Theorems 1.1–1.2, §§2–6, Corollary 6.3), Fargues–Scholze (2024, §I.9), Dat–Helm–Kurinczuk–Moss (2025, Proposition 4.17 and Theorem 4.18).</p>
+</article>
+<article class="meeting" id="meeting-16">
+<h4>Hyodo–Kato Realization of Berkovich Motives</h4>
+<p class="when"><span class="date">Wednesday, June 3, 2026</span> <span class="speaker">Tomás Abért (CUNY)</span></p>
+<p>What happens at \(\ell = p\)? Anschütz–Bosco–Le Bras–Rodríguez Camargo–Scholze construct Hyodo–Kato stacks \(X^{\mathrm{HK}}\), and for an algebraic extension \(L/\mathbb{Q}_p\) the vector bundles on \(L^{\mathrm{HK}}\) are the finite-dimensional \((\varphi, N, \mathrm{Gal}_L)\)-modules over \(\mathbb{Q}_p^{\mathrm{un}}\). We compute \(H^i_{\text{dR}}(\mathbb{G}_m)\) to explain \(f_\ast^{\mathrm{HK}}\mathcal{O} \simeq \mathcal{O}[0] \oplus \mathcal{O}(-1)[-1]\) for \(f \colon \mathbb{G}_{m,\mathbb{F}_p} \to \operatorname{Spec}\mathbb{F}_p\). Aoki characterizes Berkovich motives by a universal property and states, as an application, that the Hyodo–Kato stack determines a realization functor on them. Scholze remarks that the construction of \(L\)-parameters could then be run at \(\ell = p\), and that independence of \(\ell\) would extend to this case. The resulting semisimple \(L\)-parameter carries neither a monodromy operator nor a Hodge filtration. The comparison theorems of Nizioł and Colmez–Nizioł, by contrast, pair Hyodo–Kato cohomology with the Hodge filtration that governs \(\Pi(V)\). We close with a question of our own, whether the Igusa complex has a motivic refinement.</p>
+<p class="reading"><em>Reading.</em> Scholze (2026, Remark 2.1), Aoki (2026, Theorem 1.7 and Theorem D), Anschütz–Bosco–Le Bras–Rodríguez Camargo–Scholze (2026, §§6–7, Lemma 6.2.5, Theorem 7.1.1), Colmez–Nizioł (2025, Theorems 1.1 and 1.3).</p>
+</article>
+</section>
+</section>
+<section class="references"><h2>References</h2>
+<section class="part"><h3>Modular Curves, Elliptic Curves, and Classical Background</h3>
+<ul class="refs">
+<li>B. Conrad, <em>Math 248B – Modular curves</em> and <em>Classical analytic modular curves</em>, Stanford course notes.</li>
+<li>N. Katz, <em>Serre–Tate local moduli</em>, in <em>Surfaces algébriques</em>, Exposé Vbis, Lecture Notes in Mathematics 868, Springer (1981), 138–202.</li>
+<li>B. Mazur, <em>Modular curves and the Eisenstein ideal</em>, Publications Mathématiques de l’IHÉS 47 (1977), 33–186.</li>
+<li>J. S. Milne, <em>Abelian Varieties</em>, version 2.0 (2008).</li>
+<li>J. S. Milne, <em>Modular Functions and Modular Forms</em>, version 1.31 (2017).</li>
+<li>J. S. Milne, <em>Elliptic Curves</em>, second edition, World Scientific (2021).</li>
+</ul>
+</section>
+<section class="part"><h3>Perfectoid Shimura Varieties and Igusa Geometry</h3>
+<ul class="refs">
+<li>A. Caraiani and P. Scholze, <em>On the generic part of the cohomology of compact unitary Shimura varieties</em>, Annals of Mathematics 186 (2017), 649–766, <a href="https://doi.org/10.4007/annals.2017.186.3.1">doi:10.4007/annals.2017.186.3.1</a>, <a href="https://arxiv.org/abs/1511.02418v1">arXiv:1511.02418v1</a>.</li>
+<li>E. Mantovan, <em>On the cohomology of certain PEL-type Shimura varieties</em>, Duke Mathematical Journal 129 (2005), 573–610, <a href="https://doi.org/10.1215/S0012-7094-05-12935-0">doi:10.1215/S0012-7094-05-12935-0</a>.</li>
+<li>P. Scholze, <em>Perfectoid spaces</em>, Publications Mathématiques de l’IHÉS 116 (2012), 245–313.</li>
+<li>P. Scholze, <em>On torsion in the cohomology of locally symmetric varieties</em>, Annals of Mathematics 182 (2015), 945–1066, <a href="https://doi.org/10.4007/annals.2015.182.3.3">doi:10.4007/annals.2015.182.3.3</a>.</li>
+<li>P. Scholze and J. Weinstein, <em>Moduli of \(p\)-divisible groups</em>, Cambridge Journal of Mathematics 1 (2013), 145–237, <a href="https://arxiv.org/abs/1211.6357v2">arXiv:1211.6357v2</a>.</li>
+</ul>
+</section>
+<section class="part"><h3>\(p\)-adic Comparison Theorems and the Drinfeld Tower</h3>
+<ul class="refs">
+<li>P. Colmez, G. Dospinescu, and W. Nizioł, <em>Cohomologie \(p\)-adique de la tour de Drinfeld: le cas de la dimension 1</em>, Journal of the American Mathematical Society 33 (2020a), 311–362, <a href="https://arxiv.org/abs/1704.08928v2">arXiv:1704.08928v2</a>.</li>
+<li>P. Colmez, G. Dospinescu, and W. Nizioł, <em>Cohomology of \(p\)-adic Stein spaces</em>, Inventiones Mathematicae 219 (2020b), 873–985, <a href="https://arxiv.org/abs/1801.06686v2">arXiv:1801.06686v2</a>.</li>
+<li>P. Colmez and W. Nizioł, <em>On the cohomology of \(p\)-adic analytic spaces, I: The basic comparison theorem</em>, Journal of Algebraic Geometry 34 (2025), 1–108, <a href="https://arxiv.org/abs/2104.13448v3">arXiv:2104.13448v3</a>.</li>
+<li>G. Dospinescu and A.-C. Le Bras, <em>Revêtements du demi-plan de Drinfeld et correspondance de Langlands \(p\)-adique</em>, Annals of Mathematics 186 (2017), 321–411, <a href="https://arxiv.org/abs/1509.00606v2">arXiv:1509.00606v2</a>.</li>
+<li>M. Harris and R. Taylor, <em>The Geometry and Cohomology of Some Simple Shimura Varieties</em>, Annals of Mathematics Studies 151, Princeton University Press (2001).</li>
+<li>W. Nizioł, <em>Semistable conjecture via \(K\)-theory</em>, Duke Mathematical Journal 141 (2008), 151–178.</li>
+<li>P. Scholze, <em>\(p\)-adic Hodge theory for rigid-analytic varieties</em>, Forum of Mathematics, Pi 1 (2013), e1, <a href="https://arxiv.org/abs/1205.3463v2">arXiv:1205.3463v2</a>.</li>
+</ul>
+</section>
+<section class="part"><h3>Igusa Stacks, Fargues–Scholze, and Motivic Independence of \(\ell\)</h3>
+<ul class="refs">
+<li>J. Anschütz, G. Bosco, A.-C. Le Bras, J. E. Rodríguez Camargo, and P. Scholze, <em>Analytic de Rham stacks of Fargues–Fontaine curves</em>, <a href="https://arxiv.org/abs/2510.15196v2">arXiv:2510.15196v2</a> (2026).</li>
+<li>K. Aoki, <em>Berkovich 2-motives and normed ring stacks</em>, <a href="https://arxiv.org/abs/2603.01877v1">arXiv:2603.01877v1</a> (2026).</li>
+<li>P. Daniels, P. van Hoften, D. Kim, and M. Zhang, <em>Igusa stacks and the cohomology of Shimura varieties</em>, <a href="https://arxiv.org/abs/2408.01348v2">arXiv:2408.01348v2</a> (2026), published online in Inventiones Mathematicae, <a href="https://doi.org/10.1007/s00222-026-01457-x">doi:10.1007/s00222-026-01457-x</a>. Results are cited in the numbering of this version. The final version (v3) renumbers the results throughout, so that Theorem 8.4.9 becomes Theorem 8.18 and Theorem 9.2.1 becomes Theorem 9.7.</li>
+<li>J.-F. Dat, D. Helm, R. Kurinczuk, and G. Moss, <em>Moduli of Langlands parameters</em>, Journal of the European Mathematical Society 27 (2025), 1827–1927, <a href="https://doi.org/10.4171/JEMS/1599">doi:10.4171/JEMS/1599</a>.</li>
+<li>L. Fargues and P. Scholze, <em>Geometrization of the local Langlands correspondence</em>, <a href="https://arxiv.org/abs/2102.13459v4">arXiv:2102.13459v4</a> (2024), published as Astérisque 466 (2026).</li>
+<li>P. Scholze, <em>Geometrization of the local Langlands correspondence, motivically</em>, <a href="https://arxiv.org/abs/2501.07944v2">arXiv:2501.07944v2</a> (2026), published online in Journal für die reine und angewandte Mathematik, <a href="https://doi.org/10.1515/crelle-2026-0011">doi:10.1515/crelle-2026-0011</a>.</li>
+</ul>
+</section>
+</section>
+</main>
+<footer class="foot">Ryan Xu, 2026</footer>
+</div>
+</body>
+</html>

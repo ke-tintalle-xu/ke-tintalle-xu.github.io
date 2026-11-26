@@ -1,0 +1,70 @@
+/* The page of one recording: the scene fills the window, and the controls stay out of its way. */
+
+@font-face { font-family: "Spectral"; src: url(fonts/Spectral-Light.woff2) format("woff2"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Spectral"; src: url(fonts/Spectral-LightItalic.woff2) format("woff2"); font-weight: 300; font-style: italic; font-display: swap; }
+
+html, body { height: 100%; margin: 0; }
+body { background: #55689a; color: #fff; font: 300 1.05rem/1.4 "Spectral", Georgia, serif; overflow: hidden; -webkit-font-smoothing: antialiased; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; cursor: pointer; }
+
+.back, .caption, .play, .progress { transition: opacity 1.6s ease; }
+.back { position: fixed; left: 1.6rem; top: 1.3rem; color: rgba(255, 255, 255, 0.82); text-decoration: none; letter-spacing: 0.02em; }
+.back:hover { color: #fff; }
+
+.caption { position: fixed; left: 0; right: 0; bottom: 4.2rem; text-align: center; pointer-events: none; text-shadow: 0 1px 14px rgba(30, 40, 90, 0.35); }
+.caption p { margin: 0; }
+.caption .work { font-size: 1.5rem; letter-spacing: 0.01em; }
+.caption .movement { font-style: italic; opacity: 0.9; margin-top: 0.15rem; }
+
+.play {
+  position: fixed; left: 50%; top: 50%; width: 4.6rem; height: 4.6rem; margin: -2.3rem 0 0 -2.3rem;
+  border: 1px solid rgba(255, 255, 255, 0.75); border-radius: 50%; background: rgba(255, 255, 255, 0.06);
+  color: #fff; cursor: pointer; padding: 0; backdrop-filter: blur(2px);
+}
+.play svg { width: 1.4rem; height: 1.4rem; display: block; margin: auto; fill: currentColor; }
+.play .pause { display: none; }
+.play:hover { background: rgba(255, 255, 255, 0.14); }
+.play:focus-visible, .back:focus-visible { outline: 1.5px solid #fff; outline-offset: 4px; }
+
+.progress { position: fixed; left: 0; right: 0; bottom: 0; height: 1.1rem; cursor: pointer; opacity: 0; }
+.progress::before, .progress span { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px; }
+.progress::before { background: rgba(255, 255, 255, 0.22); }
+.progress span { background: rgba(255, 255, 255, 0.85); transform-origin: left; transform: scaleX(0); }
+
+/* once the music has begun, the button becomes a small mark in the corner */
+.begun .play { left: auto; right: 1.5rem; top: auto; bottom: 1.6rem; margin: 0; width: 2.5rem; height: 2.5rem; border-color: rgba(255, 255, 255, 0.5); transition: opacity 1.6s ease; }
+.begun .play svg { width: 0.8rem; height: 0.8rem; }
+.begun .progress { opacity: 1; }
+.playing .play .triangle { display: none; }
+.playing .play .pause { display: block; }
+.playing .caption { opacity: 0; transition-delay: 5s; }
+.idle .back, .idle .play, .idle .progress { opacity: 0; }
+.idle canvas { cursor: none; }
+
+.credit { position: fixed; right: 1.6rem; top: 1.3rem; margin: 0; font-size: 0.9rem; color: rgba(255, 255, 255, 0.8); text-shadow: 0 1px 10px rgba(30, 40, 90, 0.5); transition: opacity 1.6s ease; }
+.idle .credit { opacity: 0; }
+
+/* the performance itself, on YouTube, asked for only on a click */
+.watch, .veil .close { padding: 0; border: 0; background: none; font: inherit; letter-spacing: 0.02em; color: rgba(255, 255, 255, 0.82); cursor: pointer; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.35); text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
+.watch:hover, .veil .close:hover { color: #fff; }
+.watch:focus-visible, .veil .close:focus-visible { outline: 1.5px solid #fff; outline-offset: 4px; }
+.watch { position: fixed; left: 1.6rem; bottom: 1.5rem; text-shadow: 0 1px 10px rgba(30, 40, 90, 0.5); transition: opacity 1.6s ease; }
+.idle .watch { opacity: 0; }
+.veil { position: fixed; inset: 0; z-index: 2; box-sizing: border-box; display: grid; grid-template-rows: minmax(0, 1fr) auto; justify-items: center; gap: 1rem; padding: 3rem 1.2rem 1.4rem; background: rgba(8, 10, 28, 0.95); }
+.veil iframe { width: 100%; height: 100%; border: 0; background: #000; }
+
+/* a narrow window: the caption keeps its sonata on one line, and the credit goes beneath the way back */
+.caption { padding: 0 1.5rem; }
+.caption .work { font-size: min(1.5rem, 6.4vw); }
+.caption .work span { white-space: nowrap; }
+@media (max-width: 40rem) { .credit { top: 2.75rem; left: 1.6rem; right: auto; font-size: 0.8rem; } }
+
+/* <body data-ink="dark">: over a light picture, such as snow, the words and controls are drawn in ink */
+[data-ink="dark"], [data-ink="dark"] .back, [data-ink="dark"] .credit, [data-ink="dark"] .watch { color: rgba(33, 34, 52, 0.86); }
+[data-ink="dark"] .back, [data-ink="dark"] .credit, [data-ink="dark"] .watch, [data-ink="dark"] .caption { text-shadow: 0 0 14px rgba(255, 255, 255, 0.55); }
+[data-ink="dark"] .watch { text-decoration-color: rgba(33, 34, 52, 0.35); }
+[data-ink="dark"] .back:hover, [data-ink="dark"] .watch:hover { color: #21222f; }
+[data-ink="dark"] .play { color: rgba(33, 34, 52, 0.86); border-color: rgba(33, 34, 52, 0.5); background: rgba(255, 255, 255, 0.18); }
+[data-ink="dark"] .progress::before { background: rgba(33, 34, 52, 0.16); }
+[data-ink="dark"] .progress span { background: rgba(33, 34, 52, 0.7); }
+[data-ink="dark"] :focus-visible { outline-color: #21222f; }

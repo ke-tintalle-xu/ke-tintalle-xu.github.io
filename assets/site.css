@@ -1,0 +1,168 @@
+/* Ryan Xu's site. One style sheet for every page.
+   The colours come from the photograph on the home page: a sky at dusk that fades into the
+   white of the page. Names and labels are set in Ysabeau, reading text in Spectral, formulas
+   by KaTeX. One fine line winds down the margin from the small round mark beside the name. */
+
+@font-face { font-family: "Ysabeau"; src: url(fonts/Ysabeau.woff2) format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Ysabeau"; src: url(fonts/Ysabeau-Italic.woff2) format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Spectral"; src: url(fonts/Spectral-Light.woff2) format("woff2"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Spectral"; src: url(fonts/Spectral-LightItalic.woff2) format("woff2"); font-weight: 300; font-style: italic; font-display: swap; }
+@font-face { font-family: "Spectral"; src: url(fonts/Spectral-Regular.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Spectral"; src: url(fonts/Spectral-Italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Spectral"; src: url(fonts/Spectral-Medium.woff2) format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+
+:root {
+  --ink: #21222f;        /* the shadows at dusk */
+  --soft-ink: #36374b;
+  --sky: #e4dbe8;        /* the upper sky of the photograph */
+  --horizon: #a9a4c2;    /* the sky near the water */
+  --slate: #6a6684;      /* the same, deepened for small text */
+  --pine: #2c5a4c;       /* the trees on the bank */
+  --paper: #fff;
+  --sans: "Ysabeau", "Optima", "Gill Sans", sans-serif;
+  --serif: "Spectral", "Iowan Old Style", Georgia, serif;
+}
+
+html { font-size: 112.5%; -webkit-text-size-adjust: 100%; min-height: 100%; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: linear-gradient(var(--sky) 0, #f2ecf3 11rem, var(--paper) 27rem) no-repeat var(--paper);
+  font: 400 1.06rem/1.62 var(--serif);
+  text-rendering: optimizeLegibility;
+}
+.katex { font-size: 1.03em; }
+a { color: var(--pine); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--pine) 35%, transparent); text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+a:hover { text-decoration-color: var(--pine); }
+:focus-visible { outline: 1.5px solid var(--pine); outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3, h4 { font-family: var(--sans); font-weight: 400; margin: 0; }
+p { margin: 0; }
+p, dd, li, blockquote { text-wrap: pretty; }   /* no paragraph ends on a lone short word */
+
+.wrap { position: relative; box-sizing: border-box; width: min(100%, 70rem); margin: 0 auto; padding: 0 2rem 0 7.5rem; }
+
+/* the line: it leaves the round mark and winds down the margin */
+.creek {
+  position: absolute;
+  left: 2.6rem;
+  top: 3.55rem;
+  bottom: 2.2rem;
+  width: 48px;
+  background: url(creek.svg) repeat-y;
+  animation: flow 5s cubic-bezier(0.2, 0.6, 0.3, 1) both;
+}
+@keyframes flow { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+@media (prefers-reduced-motion: reduce) { .creek { animation: none; } }
+
+/* the head of every page */
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 2rem; padding: 1.7rem 0 0; font-family: var(--sans); }
+.top .name { position: relative; margin: 0; color: var(--ink); text-decoration: none; font-weight: 500; font-size: 1.2rem; letter-spacing: 0.01em; }
+.door { position: absolute; left: calc(2.6rem - 7.5rem + 24px - 0.55rem); top: 50%; width: 1.1rem; height: 1.1rem; margin-top: -0.55rem; color: var(--pine); }
+.top nav { display: flex; flex-wrap: wrap; gap: 0 1.7rem; font-size: 1.08rem; }
+.top nav a { color: var(--slate); text-decoration: none; }
+.top nav a:hover, .top nav a[aria-current] { color: var(--ink); }
+
+.foot { margin-top: 5rem; padding: 0 0 2.4rem; font: 400 0.95rem/1.5 var(--sans); color: var(--slate); }
+
+/* ---------------------------------------------------------------- home */
+
+.salutation { font: italic 300 2.5rem/1.2 var(--serif); margin: 5.2rem 0 3.2rem; max-width: 18em; text-wrap: balance; letter-spacing: -0.005em; }
+.home-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 33rem) minmax(0, 19rem);
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "intro aside" "rest aside";
+  justify-content: space-between;
+  column-gap: 4rem;
+}
+.intro { grid-area: intro; }
+.rest { grid-area: rest; }
+.home-grid aside { grid-area: aside; }
+.intro p, .rest > p { margin: 0 0 1.05rem; }
+.home-grid blockquote { margin: 1.15rem 0 0; padding: 0 0 0 1.4rem; border-left: 1px solid var(--horizon); font-size: 0.95em; color: var(--soft-ink); }
+.home-grid blockquote footer { margin-top: 0.5rem; font: 400 0.95rem/1.4 var(--sans); color: var(--slate); }
+.home-grid blockquote cite { font-style: italic; }
+.home-grid blockquote.short { margin-top: 2.2rem; margin-bottom: 2.2rem; }
+.home-grid blockquote.short p { font-style: italic; }
+.recordings { list-style: none; margin: 0; padding: 0; font-family: var(--sans); font-size: 1.05rem; line-height: 1.7; }
+
+aside img { display: block; width: 100%; height: auto; border-radius: 2px; }
+.currently { margin-top: 2.2rem; }
+.currently h2, .label { font: 500 1.05rem/1.4 var(--sans); color: var(--slate); letter-spacing: 0.02em; }
+.currently h2 { color: var(--ink); }
+.currently dl { margin: 0; font-size: 0.93rem; line-height: 1.5; }
+.currently dt { font-family: var(--sans); color: var(--slate); margin-top: 0.9rem; font-size: 1.02rem; }
+.currently dd { margin: 0.05rem 0 0; }
+address { font-style: normal; font-family: var(--sans); margin-top: 2rem; line-height: 1.75; }
+
+/* ---------------------------------------------------------------- pages of text */
+
+.page { max-width: 37rem; padding-top: 4.6rem; }
+.page > h1 { font-size: 2.5rem; line-height: 1.12; font-weight: 300; letter-spacing: -0.01em; margin-bottom: 1.5rem; text-wrap: balance; }
+.lede p, p.lede { font-size: 1.12rem; line-height: 1.58; }
+.page h2 { font-size: 1.55rem; margin: 3.4rem 0 0.9rem; }
+.page h3 { font-size: 1.12rem; font-weight: 500; color: var(--pine); margin: 3rem 0 0; letter-spacing: 0.01em; }
+.page h2 + .paper, .page h2 + .entry { margin-top: 1.2rem; }   /* a heading sits with what it heads */
+.small { font-size: 0.93rem; line-height: 1.5; }
+.meta { font-family: var(--sans); color: var(--slate); font-size: 1.02rem; }
+
+/* research */
+.paper { margin-top: 2.2rem; }
+.paper h3, .entry h3 { font-size: 1.32rem; line-height: 1.25; font-weight: 500; color: var(--ink); margin: 0; letter-spacing: 0; text-wrap: balance; }
+.paper .meta { margin: 0.3rem 0 0.7rem; }
+.paper .abstract { font-size: 0.97rem; line-height: 1.58; color: var(--soft-ink); }
+
+/* lists of seminars, notes and recordings */
+.entry { margin-top: 1.7rem; }
+.entry .meta, .entry h3 + p { margin-top: 0.2rem; }
+.entry p + p { margin-top: 0.2rem; }
+.talks { margin: 0; }
+.talks div { display: grid; grid-template-columns: 5.6rem 1fr; gap: 0 1rem; padding: 0.42rem 0; align-items: baseline; }
+.talks dt { font-family: var(--sans); color: var(--slate); font-size: 1.02rem; }
+.talks dd { margin: 0; }
+
+/* a seminar's page */
+.info { margin-top: 2rem; }
+.practical { margin: 0; font-size: 0.97rem; }
+.practical div { display: grid; grid-template-columns: 6.3rem 1fr; padding: 0.12rem 0; align-items: baseline; }
+.practical dt { font-family: var(--sans); color: var(--slate); font-size: 1.04rem; }
+.practical dd { margin: 0; }
+.info p { margin: 0.7rem 0 0; font-size: 0.97rem; }
+.meeting { margin-top: 1.9rem; }
+.meeting h4 { font-size: 1.32rem; line-height: 1.25; font-weight: 500; text-wrap: balance; }
+.meeting .when { font-family: var(--sans); color: var(--slate); margin: 0.2rem 0 0.6rem; font-size: 1.02rem; }
+.when .date::after { content: ", "; }
+.when .speaker { color: var(--ink); }
+.part > h3 { color: var(--slate); font-size: 1.2rem; }   /* a block's heading, quieter than a link */
+.meeting .note-link { font-family: var(--sans); font-size: 1.02rem; margin: -0.2rem 0 0.6rem; }
+.meeting .reading { margin-top: 0.5rem; font-size: 0.92rem; line-height: 1.5; color: var(--soft-ink); }
+.pause { font-family: var(--sans); font-style: italic; color: var(--slate); margin: 1.6rem 0 0; font-size: 1rem; }
+.pause + .pause { margin-top: 0.1rem; }
+.refs { list-style: none; margin: 0; padding: 0; font-size: 0.93rem; line-height: 1.5; }
+.refs li { margin-top: 0.55rem; }
+.references h3 { margin-top: 1.6rem; }
+
+/* the programme of recordings */
+.programme { list-style: none; margin: 2.4rem 0 0; padding: 0; }
+.programme li { margin-top: 1.5rem; }
+.programme a { font: 500 1.32rem/1.25 var(--sans); color: var(--ink); text-decoration-color: var(--horizon); }
+.programme a:hover { color: var(--pine); }
+
+/* ---------------------------------------------------------------- narrower windows */
+
+@media (max-width: 56rem) {
+  .home-grid { grid-template-columns: minmax(0, 33rem); grid-template-rows: auto; grid-template-areas: "intro" "aside" "rest"; }
+  .home-grid aside { margin: 1.2rem 0 2.4rem; }
+  .salutation { margin: 3.6rem 0 2.4rem; }
+}
+@media (max-width: 40rem) {
+  html { font-size: 100%; }
+  .wrap { padding: 0 1.25rem 0 2.6rem; }
+  .creek { left: 0.45rem; width: 24px; background-size: 24px 800px; top: 3.3rem; }
+  .door { left: calc(0.45rem - 2.6rem + 12px - 0.5rem); width: 1rem; height: 1rem; margin-top: -0.5rem; }
+  .salutation { font-size: 1.95rem; }
+  .page > h1 { font-size: 2rem; }
+  .page { padding-top: 3rem; }
+  .talks div { grid-template-columns: 1fr; padding: 0.5rem 0; }   /* the date above its talk */
+  .top nav { gap: 0 0.85em; font-size: min(1.08rem, 4.6vw); }
+}
